@@ -3,10 +3,11 @@ from sqlalchemy.engine import URL
 from sqlalchemy.orm import declarative_base, sessionmaker
 from pydantic import BaseModel
 from typing import Union
+import os
 url = URL.create(
     drivername="postgresql",
     username="postgres",
-    password="Abc@123",
+    password=os.environ["DB_PASSWORD"],
     host="localhost",
     database="imdb",
     port=5432

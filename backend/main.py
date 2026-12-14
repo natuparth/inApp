@@ -17,14 +17,14 @@ origins = [
     "http://localhost:5173",
 ]
 
-SECRET_KEY = "a72746cabf9f0036435168e5461180364dd12b10334f052497628bbe0c605bd1"
+SECRET_KEY = os.environ["SECRET_KEY"]
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="token")
 
 
-password = quote_plus("Abc@123")
+password = quote_plus(os.environ["DB_PASSWORD"])
 app = FastAPI()
 user = "postgres"
 host = "localhost"

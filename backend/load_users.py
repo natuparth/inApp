@@ -1,8 +1,9 @@
 from sqlalchemy import create_engine, text
+import os
 from urllib.parse import quote_plus
 
 # 🔧 Replace with your DB URL (PostgreSQL example)
-password = quote_plus("Abc@123")
+password = quote_plus(os.environ["DB_PASSWORD"])
 user='postgres'
 user = "postgres"
 host = "localhost"

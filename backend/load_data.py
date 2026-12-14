@@ -5,7 +5,7 @@ import os
 DB_CONFIG = {
     "dbname": "imdb",
     "user": "postgres",
-    "password": "Abc@123",
+    "password": os.environ["DB_PASSWORD"],
     "host": "localhost",
     "port": "5432",
     "options": "-c search_path=inapp"
